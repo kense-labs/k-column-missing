@@ -1,7 +1,7 @@
 namespace column_missing;
 
 import std;
-import .internal.core;
+import .internal.column_missing_core;
 
 struct FillReport {
     ok:              bool = false,
@@ -17,7 +17,7 @@ fn missing_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn fill_null(vals: i64[:], valid_mask: i64, n: i64, mode: i64, fill_val: i64) -> FillReport {
-    if !core::valid_strategy(mode) || n <= 0 || n > 16 || n > vals.len {
+    if !column_missing_core::valid_strategy(mode) || n <= 0 || n > 16 || n > vals.len {
         return FillReport { ok: false, rc: 1, .. };
     }
     var filled:   i64 = 0;

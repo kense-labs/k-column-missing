@@ -1,4 +1,4 @@
-namespace core;
+namespace column_missing_core;
 
 import std;
 
