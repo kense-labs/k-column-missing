@@ -1,6 +1,6 @@
 # k-column-missing
 
-K0734 · 缺失值管理 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0734 · 缺失值管理 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 列缺失值填充引擎，支持常量填充(1)与前向填充(2)，精确更新有效位图并报告剩余未填充 NULL 数。
 
@@ -11,7 +11,7 @@ K0734 · 缺失值管理 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import column_missing;`：
 
 ```sh
-k add kense-labs/k-column-missing --version "^0.1.0"
+k add kense-labs/k-column-missing --version "^0.1.1"
 k lock
 k audit
 ```
