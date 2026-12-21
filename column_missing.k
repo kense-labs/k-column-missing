@@ -11,12 +11,12 @@ struct FillReport {
     sum_after:       i64  = 0,
 }
 
-fn missing_diagnostic(rc: i64) -> const u8[:] {
+inline fn missing_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "unsupported fill mode (1=const, 2=ffill)";
 }
 
-fn fill_null(vals: i64[:], valid_mask: i64, n: i64, mode: i64, fill_val: i64) -> FillReport {
+inline fn fill_null(vals: i64[:], valid_mask: i64, n: i64, mode: i64, fill_val: i64) -> FillReport {
     if !column_missing_core::valid_strategy(mode) || n <= 0 || n > 16 || n > vals.len {
         return FillReport { ok: false, rc: 1, .. };
     }
